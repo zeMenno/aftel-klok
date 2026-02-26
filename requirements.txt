@@ -1,0 +1,4 @@
+# Aftelklok – minimal dependencies.
+# GUI uses tkinter (Python standard library). Pillow for JPEG/PNG on the clock.
+# Python 3.10+ recommended.
+Pillow>=10.0.0
